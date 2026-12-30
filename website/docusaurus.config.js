@@ -3,7 +3,8 @@
 
 module.exports = {
   title: 'SixthView Benchmark',
-  tagline: 'Spatial reasoning from text and images',
+  tagline: 'Hidden-view reconstruction and 3D assembly reasoning',
+  favicon: 'icons/cube.svg',
   url: 'https://facebookresearch.github.io',
   baseUrl: '/sixthview_benchmark/',
   organizationName: 'facebookresearch',
@@ -16,13 +17,22 @@ module.exports = {
     '@docusaurus/plugin-sitemap',
   ],
   themeConfig: {
+    image: 'figures/assembly.png',
+    colorMode: {respectPrefersColorScheme: true},
     navbar: {
-      title: 'SixthView Benchmark',
-      items: [{
-        href: 'https://github.com/facebookresearch/sixthview_benchmark',
-        label: 'GitHub',
-        position: 'right',
-      }],
+      title: 'SixthView',
+      logo: {alt: '', src: 'icons/cube.svg'},
+      items: [
+        {to: '/#example', label: 'Puzzle', position: 'right'},
+        {to: '/#results', label: 'Results', position: 'right'},
+        {to: '/#download', label: 'Data', position: 'right'},
+        {to: '/#citation', label: 'Citation', position: 'right'},
+        {
+          href: 'https://github.com/facebookresearch/sixthview_benchmark',
+          label: 'GitHub',
+          position: 'right',
+        },
+      ],
     },
     footer: {
       copyright: 'Copyright © Meta Platforms, Inc. and affiliates. CC BY-NC 4.0.',

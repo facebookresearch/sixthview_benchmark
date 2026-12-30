@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add WACV paper links, animated geometry examples, interactive results and a citation.
+  Report single-attempt follow-up evaluations separately from the paper.
+
 - Update vulnerable documentation dependencies and remove unused SVG tooling.
 - Separate GitHub Pages deployment from CI and add a Pages configuration check.
 - Update CI setup actions and pin the runner to Ubuntu 24.04.
