@@ -1,0 +1,357 @@
+{
+  "paper": [
+    {
+      "name": "Gemini 3.7 Flash",
+      "scores": [
+        11.9,
+        22.4,
+        77.7,
+        79.8
+      ]
+    },
+    {
+      "name": "GPT-5.5",
+      "scores": [
+        6.8,
+        13.5,
+        33.6,
+        33.2
+      ]
+    },
+    {
+      "name": "Claude Opus 4.8",
+      "scores": [
+        11.4,
+        22.4,
+        85.6,
+        85.4
+      ]
+    }
+  ],
+  "geometry": {
+    "n": 506,
+    "models": [
+      {
+        "name": "Claude Opus 5.6",
+        "scores": [
+          261,
+          505
+        ]
+      },
+      {
+        "name": "GPT-6.2 Sol",
+        "scores": [
+          205,
+          477
+        ]
+      },
+      {
+        "name": "Gemini 4 Neon",
+        "scores": [
+          133,
+          505
+        ]
+      },
+      {
+        "name": "Claude Sonnet 5.6",
+        "scores": [
+          114,
+          441
+        ]
+      },
+      {
+        "name": "GPT-6.3 Astra",
+        "scores": [
+          98,
+          443
+        ]
+      },
+      {
+        "name": "Claude Opus 5.5",
+        "scores": [
+          72,
+          492
+        ]
+      },
+      {
+        "name": "Claude Sonnet 5.5",
+        "scores": [
+          49,
+          301
+        ]
+      },
+      {
+        "name": "GPT-6.0 Luna",
+        "scores": [
+          25,
+          148
+        ]
+      }
+    ]
+  },
+  "format": {
+    "n": 380,
+    "models": [
+      {
+        "name": "Claude Opus 5.6",
+        "scores": [
+          186,
+          373
+        ]
+      },
+      {
+        "name": "GPT-6.2 Sol",
+        "scores": [
+          155,
+          312
+        ]
+      },
+      {
+        "name": "GPT-6.3 Astra",
+        "scores": [
+          73,
+          284
+        ]
+      },
+      {
+        "name": "Claude Opus 5.5",
+        "scores": [
+          55,
+          110
+        ]
+      },
+      {
+        "name": "Claude Sonnet 5.5",
+        "scores": [
+          39,
+          68
+        ]
+      }
+    ]
+  },
+  "effort": {
+    "n": 550,
+    "models": [
+      {
+        "name": "Claude Opus 5.6",
+        "scores": [
+          272,
+          290
+        ]
+      },
+      {
+        "name": "GPT-6.2 Sol",
+        "scores": [
+          218,
+          286
+        ]
+      },
+      {
+        "name": "GPT-6.3 Astra",
+        "scores": [
+          102,
+          198
+        ]
+      },
+      {
+        "name": "Claude Opus 5.5",
+        "scores": [
+          71,
+          89
+        ]
+      },
+      {
+        "name": "GPT-6.0 Luna",
+        "scores": [
+          24,
+          43
+        ]
+      }
+    ]
+  },
+  "size": [
+    {
+      "n": 196,
+      "models": [
+        {
+          "name": "Claude Opus 5.6",
+          "scores": [
+            191,
+            196
+          ]
+        },
+        {
+          "name": "GPT-6.2 Sol",
+          "scores": [
+            162,
+            190
+          ]
+        },
+        {
+          "name": "Gemini 4 Neon",
+          "scores": [
+            127,
+            196
+          ]
+        },
+        {
+          "name": "Claude Sonnet 5.6",
+          "scores": [
+            111,
+            191
+          ]
+        },
+        {
+          "name": "GPT-6.3 Astra",
+          "scores": [
+            88,
+            194
+          ]
+        },
+        {
+          "name": "Claude Opus 5.5",
+          "scores": [
+            72,
+            192
+          ]
+        },
+        {
+          "name": "Claude Sonnet 5.5",
+          "scores": [
+            49,
+            175
+          ]
+        },
+        {
+          "name": "GPT-6.0 Luna",
+          "scores": [
+            25,
+            110
+          ]
+        }
+      ]
+    },
+    {
+      "n": 141,
+      "models": [
+        {
+          "name": "Claude Opus 5.6",
+          "scores": [
+            65,
+            141
+          ]
+        },
+        {
+          "name": "GPT-6.2 Sol",
+          "scores": [
+            37,
+            130
+          ]
+        },
+        {
+          "name": "GPT-6.3 Astra",
+          "scores": [
+            8,
+            124
+          ]
+        },
+        {
+          "name": "Gemini 4 Neon",
+          "scores": [
+            6,
+            141
+          ]
+        },
+        {
+          "name": "Claude Sonnet 5.6",
+          "scores": [
+            1,
+            123
+          ]
+        },
+        {
+          "name": "Claude Opus 5.5",
+          "scores": [
+            0,
+            138
+          ]
+        },
+        {
+          "name": "Claude Sonnet 5.5",
+          "scores": [
+            0,
+            70
+          ]
+        },
+        {
+          "name": "GPT-6.0 Luna",
+          "scores": [
+            0,
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "n": 169,
+      "models": [
+        {
+          "name": "GPT-6.2 Sol",
+          "scores": [
+            6,
+            157
+          ]
+        },
+        {
+          "name": "Claude Opus 5.6",
+          "scores": [
+            5,
+            168
+          ]
+        },
+        {
+          "name": "Claude Sonnet 5.6",
+          "scores": [
+            2,
+            127
+          ]
+        },
+        {
+          "name": "GPT-6.3 Astra",
+          "scores": [
+            2,
+            125
+          ]
+        },
+        {
+          "name": "Gemini 4 Neon",
+          "scores": [
+            0,
+            168
+          ]
+        },
+        {
+          "name": "Claude Opus 5.5",
+          "scores": [
+            0,
+            162
+          ]
+        },
+        {
+          "name": "Claude Sonnet 5.5",
+          "scores": [
+            0,
+            56
+          ]
+        },
+        {
+          "name": "GPT-6.0 Luna",
+          "scores": [
+            0,
+            9
+          ]
+        }
+      ]
+    }
+  ]
+}

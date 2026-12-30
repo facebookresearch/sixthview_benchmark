@@ -1,0 +1,22 @@
+[
+  {
+    "id": "wacv",
+    "label": "WACV Open Access",
+    "url": "https://openaccess.thecvf.com/content/WACV2027/html/Khosravi_SixthView_A_Benchmark_for_Hidden-View_Reconstruction_and_3D_Assembly_Reasoning_WACV_2027_paper.html"
+  },
+  {
+    "id": "arxiv",
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2611.23891"
+  },
+  {
+    "id": "hf",
+    "label": "Hugging Face",
+    "url": "https://huggingface.co/datasets/facebook/sixthview_benchmark"
+  },
+  {
+    "id": "video",
+    "label": "YouTube",
+    "url": "https://www.youtube.com/watch?v=71pfOZlNIVs"
+  }
+]
